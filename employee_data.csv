@@ -1,0 +1,26 @@
+employee_id,name,department,role,salary,hire_date,manager_id,city,age,gender,performance_score,years_experience,education
+E001,Alice Johnson,Sales,Senior Rep,72000,2020-03-15,M001,New York,32,F,4.5,8,Bachelor
+E002,Bob Smith,Sales,Sales Rep,58000,2021-07-01,M001,Chicago,28,M,3.8,4,Bachelor
+E003,Carol Williams,Sales,Senior Rep,75000,2019-11-20,M001,Los Angeles,35,F,4.7,11,Master
+E004,Dave Brown,Engineering,Engineer,95000,2020-01-10,M002,San Francisco,30,M,4.2,6,Master
+E005,Eve Davis,Sales,Sales Rep,55000,2022-04-18,M001,Houston,26,F,3.5,3,Bachelor
+E006,Frank Miller,Engineering,Senior Eng,115000,2018-06-05,M002,Seattle,38,M,4.8,14,PhD
+E007,Grace Wilson,HR,HR Manager,80000,2019-08-22,M003,New York,34,F,4.3,10,Master
+E008,Henry Moore,Engineering,Engineer,92000,2021-02-14,M002,Austin,29,M,4.0,5,Bachelor
+E009,Iris Taylor,Marketing,Marketing Mgr,85000,2020-09-30,M004,Chicago,33,F,4.4,9,Master
+E010,Jack Anderson,HR,HR Rep,62000,2022-01-15,M003,Dallas,27,M,3.6,3,Bachelor
+E011,Karen Thomas,Engineering,Senior Eng,118000,2017-12-01,M002,San Francisco,40,F,4.9,16,PhD
+E012,Leo Jackson,Marketing,Marketing Rep,65000,2021-10-05,M004,Los Angeles,29,M,3.9,5,Bachelor
+E013,Mia White,Sales,Sales Rep,57000,2022-08-20,M001,Miami,25,F,3.7,2,Bachelor
+E014,Noah Harris,Engineering,Engineer,88000,2021-05-12,M002,Denver,31,M,3.8,5,Master
+E015,Olivia Martin,Marketing,Senior Mktr,90000,2019-03-08,M004,New York,36,F,4.6,12,Master
+E016,Paul Garcia,HR,HR Rep,60000,2023-01-09,M003,Phoenix,24,M,3.4,1,Bachelor
+E017,Quinn Lee,Engineering,Junior Eng,75000,2023-03-15,M002,Seattle,23,M,3.5,1,Bachelor
+E018,Rachel Clark,Sales,Senior Rep,78000,2018-11-25,M001,Boston,37,F,4.6,13,Master
+E019,Sam Lewis,Marketing,Marketing Rep,63000,2022-06-01,M004,Atlanta,28,M,3.7,4,Bachelor
+E020,Tina Robinson,Engineering,Senior Eng,112000,2018-04-17,M002,San Jose,39,F,4.7,15,Master
+E021,Uma Walker,HR,HR Manager,82000,2020-07-14,M003,Chicago,33,F,4.2,9,Bachelor
+E022,Victor Hall,Sales,Sales Rep,54000,2023-05-20,M001,Houston,24,M,3.3,1,Bachelor
+E023,Wendy Allen,Marketing,Senior Mktr,88000,2019-09-11,M004,Seattle,35,F,4.5,11,Master
+E024,Xander Young,Engineering,Engineer,91000,2021-08-03,M002,Austin,30,M,4.1,6,Bachelor
+E025,Yara King,HR,HR Rep,61000,2022-11-28,M003,New York,26,F,3.6,2,Bachelor

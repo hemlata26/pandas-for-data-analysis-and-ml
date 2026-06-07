@@ -1,0 +1,51 @@
+order_id,date,region,salesperson,product,category,quantity,unit_price,discount,customer_id,customer_name
+1001,2024-01-05,North,Alice,Laptop Pro,Electronics,2,999.99,0.05,C001,TechCorp
+1002,2024-01-08,South,Bob,Wireless Mouse,Electronics,5,29.99,0.00,C002,MediCare
+1003,2024-01-10,East,Carol,Office Chair,Furniture,3,249.99,0.10,C003,RetailPlus
+1004,2024-01-15,West,Dave,Standing Desk,Furniture,1,599.99,0.15,C004,EduLearn
+1005,2024-01-18,North,Alice,Laptop Pro,Electronics,1,999.99,0.05,C005,StartupXY
+1006,2024-01-22,South,Bob,Keyboard,Electronics,8,79.99,0.00,C001,TechCorp
+1007,2024-01-25,East,Carol,Webcam,Electronics,4,89.99,0.10,C006,HealthNet
+1008,2024-02-02,West,Dave,Monitor 27in,Electronics,2,449.99,0.05,C003,RetailPlus
+1009,2024-02-05,North,Eve,Notebook A5,Stationery,20,4.99,0.00,C007,GovOffice
+1010,2024-02-10,South,Bob,Laptop Pro,Electronics,3,999.99,0.10,C002,MediCare
+1011,2024-02-14,East,Carol,Whiteboard,Furniture,2,149.99,0.00,C008,LegalFirm
+1012,2024-02-18,West,Dave,Laptop Pro,Electronics,1,999.99,0.05,C009,FinanceHub
+1013,2024-02-20,North,Alice,Monitor 27in,Electronics,3,449.99,0.10,C010,Logistics
+1014,2024-02-25,South,Eve,Pen Set,Stationery,50,1.99,0.00,C001,TechCorp
+1015,2024-03-01,East,Carol,Standing Desk,Furniture,2,599.99,0.10,C004,EduLearn
+1016,2024-03-05,West,Dave,Webcam,Electronics,6,89.99,0.05,C005,StartupXY
+1017,2024-03-08,North,Alice,Keyboard,Electronics,4,79.99,0.00,C011,MediaGrp
+1018,2024-03-12,South,Bob,Office Chair,Furniture,5,249.99,0.15,C012,Consult
+1019,2024-03-15,East,Carol,Wireless Mouse,Electronics,10,29.99,0.00,C013,CloudSys
+1020,2024-03-18,West,Eve,Notebook A5,Stationery,30,4.99,0.00,C007,GovOffice
+1021,2024-03-22,North,Alice,Laptop Pro,Electronics,2,999.99,0.05,C014,AutoDrive
+1022,2024-03-25,South,Bob,Monitor 27in,Electronics,4,449.99,0.10,C002,MediCare
+1023,2024-03-28,East,Dave,Pen Set,Stationery,100,1.99,0.00,C015,SchoolNet
+1024,2024-04-02,West,Carol,Laptop Pro,Electronics,3,999.99,0.05,C009,FinanceHub
+1025,2024-04-05,North,Eve,Standing Desk,Furniture,1,599.99,0.00,C016,PropMgmt
+1026,2024-04-10,South,Alice,Webcam,Electronics,7,89.99,0.10,C017,FoodChain
+1027,2024-04-12,East,Bob,Office Chair,Furniture,4,249.99,0.10,C018,SportsCo
+1028,2024-04-15,West,Dave,Keyboard,Electronics,6,79.99,0.05,C003,RetailPlus
+1029,2024-04-18,North,Alice,Wireless Mouse,Electronics,15,29.99,0.00,C019,InsureCo
+1030,2024-04-22,South,Eve,Monitor 27in,Electronics,2,449.99,0.05,C020,PharmaCo
+1031,2024-04-25,East,Carol,Notebook A5,Stationery,40,4.99,0.00,C008,LegalFirm
+1032,2024-05-01,West,Bob,Laptop Pro,Electronics,2,999.99,0.10,C021,AgriTech
+1033,2024-05-05,North,Alice,Office Chair,Furniture,3,249.99,0.05,C022,ManuCorp
+1034,2024-05-08,South,Dave,Standing Desk,Furniture,2,599.99,0.15,C023,TransLog
+1035,2024-05-12,East,Carol,Monitor 27in,Electronics,5,449.99,0.10,C024,EnviroGrp
+1036,2024-05-15,West,Eve,Keyboard,Electronics,9,79.99,0.00,C025,TechStart
+1037,2024-05-18,North,Bob,Webcam,Electronics,3,89.99,0.05,C026,RetailNet
+1038,2024-05-22,South,Alice,Laptop Pro,Electronics,4,999.99,0.05,C027,HealthPlus
+1039,2024-05-25,East,Dave,Pen Set,Stationery,75,1.99,0.00,C028,EduWorld
+1040,2024-05-28,West,Carol,Wireless Mouse,Electronics,12,29.99,0.00,C029,MediaNet
+1041,2024-06-02,North,Eve,Office Chair,Furniture,2,249.99,0.10,C030,LawGroup
+1042,2024-06-05,South,Bob,Monitor 27in,Electronics,3,449.99,0.05,C031,BankCorp
+1043,2024-06-10,East,Alice,Laptop Pro,Electronics,1,999.99,0.00,C032,InsureTech
+1044,2024-06-12,West,Dave,Whiteboard,Furniture,3,149.99,0.05,C033,HotelGrp
+1045,2024-06-15,North,Carol,Standing Desk,Furniture,2,599.99,0.10,C034,RealEstate
+1046,2024-06-18,South,Eve,Keyboard,Electronics,5,79.99,0.00,C035,FintechCo
+1047,2024-06-22,East,Bob,Webcam,Electronics,8,89.99,0.10,C036,GameStudio
+1048,2024-06-25,West,Alice,Notebook A5,Stationery,25,4.99,0.00,C037,ArchFirm
+1049,2024-06-28,North,Dave,Wireless Mouse,Electronics,6,29.99,0.05,C038,SupplyMax
+1050,2024-06-30,South,Carol,Laptop Pro,Electronics,2,999.99,0.10,C039,AeroSpace
